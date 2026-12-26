@@ -87,7 +87,7 @@ The RTM maps each application module and requirement to its corresponding test s
 **Release Recommendation:** **No-Go (Not Ready for Release)** due to 24 open High-priority defects and 4 blocked test cases requiring fixes and retesting.
 
 ## Screenshots and Evidence
-- UI and functional bug screenshots are stored in the [`3-Screenshots`](.) folder in this repository and linked/attached to each Jira ticket.
+- UI and functional bug screenshots are stored in the [`3-Screenshots`](LambdaTest-Ecommerce-Testing-Project/3-Screenshots) folder in this repository and linked/attached to each Jira ticket.
 
 ## Jira Project Link
 - [View Jira Board & Bug Report](https://rupakpal9163617599.atlassian.net/jira/software/projects/COM/boards/37?filter=&groupBy=none&atlOrigin=eyJpIjoiY2YxNzM4NDUzNTA2NGFjNGFiOGNiZTUyYTQ0MjcxYzciLCJwIjoiaiJ9)
