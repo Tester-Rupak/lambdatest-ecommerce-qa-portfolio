@@ -44,7 +44,7 @@ This repository showcases a complete Manual and API Quality Assurance testing pr
 - **Tool Used:** Postman
 - **Authentication Type:** None (Unauthenticated / Public endpoints; data-driven testing without auth headers)
 - **Validations Performed:** HTTP status codes (`200`, `302`, `404`), JSON response body structure, required fields, negative payloads, and response times.
-- Detailed endpoint results: [Link to Postman Collection]
+- Detailed endpoint results: [View Postman Collection](LambdaTest-Ecommerce-Testing-Project/2-API-Testing/Lambdatest API.postman_collection.json)
 
 ## Bug Reporting and Tracking
 All **66 identified defects** were logged in **Jira** with severity, priority, steps to reproduce, expected vs. actual results, and screenshot evidence.
@@ -93,7 +93,7 @@ The RTM maps each application module and requirement to its corresponding test s
 - [View Jira Board & Bug Report](https://rupakpal9163617599.atlassian.net/jira/software/projects/COM/boards/37?filter=&groupBy=none&atlOrigin=eyJpIjoiY2YxNzM4NDUzNTA2NGFjNGFiOGNiZTUyYTQ0MjcxYzciLCJwIjoiaiJ9)
 
 ## Postman Collection Link
-- [View Postman API Collection](C:\Users\rupak\OneDrive\Desktop\LambdaTest-Ecommerce-Testing-Project\2-API-Testing)
+- [View Postman API Collection](LambdaTest-Ecommerce-Testing-Project/2-API-Testing/Lambdatest API.postman_collection.json)
 
 ## Project Limitations
 - Testing was performed on a public demo/staging environment without access to backend source code or database logs.
